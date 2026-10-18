@@ -36,13 +36,14 @@ int32_t main(){
                     if(v[j+1]==0){
                         if(v[j+2]==0){
                             per = 2;
+                            ans++;
                             continue;
                         }
                         ans++;
                         j++;
                         per = 2;
                     }else{
-                        ans++;
+                        ans++;  
                         per = 2;
                         continue;
                     }
