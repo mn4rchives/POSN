@@ -9,3 +9,6 @@ int32_t main(){
 
     return 0;  
 }
+
+    freopen(".in", "r",stdin);
+    freopen(".out", "w",stdout);
